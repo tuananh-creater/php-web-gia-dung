@@ -3,7 +3,7 @@
 ## 1. Clone project
 
 ```bash
-git clone https://github.com/yourname/project-name.git
+git clone https://github.com/tuananh-creater/php-web-gia-dung.git
 ```
 
 ---
